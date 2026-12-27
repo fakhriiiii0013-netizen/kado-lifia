@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;1,900&display=swap');
+*{font-family:'Poppins',cursive;box-sizing:border-box}
+body{color:azure;width:100%;min-height:100vh;margin:0;padding:24px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;background-color:black;text-align:center}
+.greetings{font-size:clamp(2.4rem,8vw,5.5rem);font-weight:900;line-height:1.12}
+.greeting-line{display:flex;justify-content:center;gap:.045em;white-space:nowrap}
+.greetings span{display:inline-block;animation:glow 2.5s ease-in-out infinite}
+@keyframes glow{0%,100%{color:#fff;text-shadow:0 0 12px #39c6d6,0 0 50px #39c6d6,0 0 100px #39c6d6}10%,90%{color:#111;text-shadow:none}}
+.greetings span:nth-child(2){animation-delay:.2s}.greetings span:nth-child(3){animation-delay:.4s}.greetings span:nth-child(4){animation-delay:.6s}.greetings span:nth-child(5){animation-delay:.8s}.greeting-line:nth-child(2) span:nth-child(1){animation-delay:1s}.greeting-line:nth-child(2) span:nth-child(2){animation-delay:1.2s}.greeting-line:nth-child(2) span:nth-child(3){animation-delay:1.4s}.greeting-line:nth-child(2) span:nth-child(4){animation-delay:1.6s}.greeting-line:nth-child(2) span:nth-child(5){animation-delay:1.8s}.greeting-line:nth-child(2) span:nth-child(6){animation-delay:2s}.greeting-line:nth-child(2) span:nth-child(7){animation-delay:2.2s}.greeting-line:nth-child(2) span:nth-child(8){animation-delay:2.4s}
+.description{font-size:clamp(.85rem,2.5vw,1.25rem);margin:22px 0;max-width:700px}
+.button button{border:0;border-radius:10px;padding:10px 18px;background:#ffc4df}.button a{text-decoration:none;font-size:1rem;color:#24131c;font-weight:600}
+@media(max-width:380px){.greetings{font-size:2.1rem}.description{font-size:.8rem}}
+
+/* Tema ulang tahun pink untuk Lifia */
+.greetings span {
+  animation-name: pink-glow;
+}
+@keyframes pink-glow {
+  0%, 100% {
+    color: #fff0f7;
+    text-shadow: 0 0 12px #ff69b4, 0 0 30px #ff69b4, 0 0 65px #ff1493, 0 0 100px #ff69b4;
+  }
+  10%, 90% {
+    color: #211018;
+    text-shadow: none;
+  }
+}
